@@ -374,7 +374,13 @@ img {
 
 .contact-form {
   display: grid;
-  gap: 17px;
+  justify-items: start;
+  gap: 10px;
+}
+
+.contact-form .button {
+  width: auto;
+  padding: 11px 20px;
 }
 
 .form-row {
