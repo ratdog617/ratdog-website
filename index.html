@@ -239,47 +239,18 @@
         <p class="eyebrow">Kontakta Ratdog</p>
         <h2 class="section-title">Berätta vad du behöver hjälp med.</h2>
         <p>
-          Fyll i formuläret och beskriv problemet.
-          Vi återkommer så snart vi kan.
+          Mejla oss och berätta var du har sett gnagare
+          eller tecken på aktivitet. Vi återkommer så snart vi kan.
         </p>
         <p>Verksamhetsområde: Västra Götaland.</p>
       </div>
 
-      <form id="contactForm"
-            class="contact-form"
-            action="https://formspree.io/f/mnpqvrye"
-            method="POST">
-
-        <div class="form-row">
-          <div class="form-field">
-            <label for="name">Namn *</label>
-            <input id="name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="form-field">
-            <label for="email">E-post *</label>
-            <input id="email" name="email" type="email" autocomplete="email" required>
-          </div>
-        </div>
-
-        <div class="form-field">
-          <label for="phone">Telefon</label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel">
-        </div>
-
-        <div class="form-field">
-          <label for="message">Beskriv problemet *</label>
-          <textarea id="message" name="message" rows="5"
-                    placeholder="Var har du sett gnagare eller tecken på aktivitet?"
-                    required></textarea>
-        </div>
-
-        <button class="button" type="submit">Skicka förfrågan</button>
+      <div class="contact-form">
+        <a href="#kontakt" id="emailContactButton" class="button">Kontakta Ratdog</a>
         <p class="form-small">
-          Formuläret skickas via Formspree.
-          Dina uppgifter används för att besvara din förfrågan.
+          (Håll gärna koll i skräppostmappen om du inte hittar vårt svar.)
         </p>
-        <p id="formMessage" class="form-message" aria-live="polite"></p>
-      </form>
+      </div>
     </div>
   </section>
 </main>
@@ -297,5 +268,14 @@
   </div>
 </footer>
 
+
+<script>
+  // Build the address on click so it is not displayed as plain text in the page source.
+  document.getElementById("emailContactButton").addEventListener("click", function (event) {
+    event.preventDefault();
+    const address = String.fromCharCode(106,111,104,97,110,46,97,110,100,114,101,64,109,97,105,108,46,99,111,109);
+    window.location.href = "mailto:" + address;
+  });
+</script>
 </body>
 </html>
