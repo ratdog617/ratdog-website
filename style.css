@@ -82,8 +82,10 @@ img { display: block; max-width: 100%; }
 .faq-item:first-child { border-top: 1px solid var(--line); }
 .faq-item summary { cursor: pointer; font-family: Georgia, serif; font-size: 21px; padding-right: 25px; }
 .faq-item p { margin: 16px 0 0; color: var(--muted); }
-.contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 85px; }
-.contact-copy p { max-width: 350px; }
+.contact-grid { display: block; text-align: center; }
+.contact-copy { max-width: 720px; margin: 0 auto; }
+.contact-copy p { max-width: 100%; margin-left: auto; margin-right: auto; }
+.contact-copy .form-small { margin-top: 24px; }
 
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
 .form-field { display: flex; flex-direction: column; gap: 7px; }
