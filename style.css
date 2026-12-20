@@ -31,7 +31,7 @@ body {
 a { color: inherit; }
 img { display: block; max-width: 100%; }
 .container { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
-.site-header { background: var(--bg); border-bottom: 1px solid var(--line); }
+.site-header { position: sticky; top: 0; z-index: 1000; background: var(--bg); border-bottom: 1px solid var(--line); }
 .header-inner { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { font-family: Georgia, serif; font-size: 30px; font-weight: bold; letter-spacing: -1px; color: var(--green); text-decoration: none; }
 .site-nav { display: flex; align-items: center; gap: 28px; }
@@ -85,30 +85,6 @@ img { display: block; max-width: 100%; }
 .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 85px; }
 .contact-copy p { max-width: 350px; }
 
-/* En enda fast kontaktknapp */
-.floating-contact {
-  position: fixed;
-  right: 24px;
-  bottom: 24px;
-  z-index: 1000;
-  padding: 13px 21px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, .22);
-}
-.floating-contact-note {
-  position: fixed;
-  right: 24px;
-  bottom: 72px;
-  z-index: 1000;
-  max-width: 245px;
-  margin: 0;
-  padding: 5px 8px;
-  border-radius: 3px;
-  background: rgba(255, 255, 255, .94);
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.35;
-  text-align: right;
-}
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
 .form-field { display: flex; flex-direction: column; gap: 7px; }
 .form-field label { font-size: 13px; font-weight: 700; }
@@ -148,6 +124,4 @@ img { display: block; max-width: 100%; }
   .form-row { grid-template-columns: 1fr; }
   .footer-inner { flex-direction: column; align-items: flex-start; }
   .section-title { font-size: 36px; }
-  .floating-contact { right: 14px; bottom: 14px; padding: 12px 17px; }
-  .floating-contact-note { right: 14px; bottom: 60px; max-width: 210px; font-size: 10px; }
 }
